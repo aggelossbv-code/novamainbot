@@ -14,7 +14,7 @@ from typing import Optional
 import os
 
 # Bot configuration
-DISCORD_TOKEN = os.environ.get('DISCORD_TOKEN', MTQ3ODc1MTY0OTM3MDQ3MjU4OQ.GSqiRM.zB3YddVyWOL9IhwFgUONJkBBWH7V3D3Kzu01tQ)
+DISCORD_TOKEN = os.environ.get('DISCORD_TOKEN', "MTQ3ODc1MTY0OTM3MDQ3MjU4OQ.GTE7M5.xjx2sevhTXzZKXRbxn8P1FoNyR6Mw00eW2sryM")
 GUILD_ID = int(os.environ.get('GUILD_ID', 1058795236677144617))
 ADMIN_ROLE_ID = int(os.environ.get('ADMIN_ROLE_ID', 1478766224971272192))
 API_PORT = int(os.environ.get('PORT', 8080))
